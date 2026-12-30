@@ -12,5 +12,19 @@
     "imagenes": [
       "463ce92229528fc415cee18e207f31ac.jpg"
     ]
+  },
+  {
+    "id": "1798640793",
+    "creado_en": 1798640793,
+    "titulo": "Producto TEST",
+    "categoria": "Accesorios Pc",
+    "precio": "10.000",
+    "estado": "Disponible",
+    "condicion": "Usado - Como nuevo",
+    "descripcion": "Pureba de producto",
+    "detalles": "",
+    "imagenes": [
+      "Producto_TEST.webp"
+    ]
   }
 ]
